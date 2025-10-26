@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdura - Sustainable Fashion for a Better Tomorrow</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10b981',
+                        secondary: '#065f46'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .leaf-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .leaf-animation:nth-child(2) {
+            animation-delay: -2s;
+        }
+
+        .leaf-animation:nth-child(3) {
+            animation-delay: -4s;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+                opacity: 0.7;
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(5deg);
+                opacity: 1;
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card {
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(16, 185, 129, 0.1);
+        }
+
+        .product-overlay {
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Navigation -->
+       <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                 <div class="w-28 h-28 mx-auto mb-4">
+                <img src="Images/Logo-removebg-preview.png"
+                    alt="logo" class="w-full h-full object-contain">
+            </div>
+                    <span class="text-2xl font-[''] text-primary">Verdura</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="Index.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="Return & Recycle.html" class="text-gray-700 hover:text-primary transition-colors">Return & Recycle</a>
+                    <a href="#collections" class="text-gray-700 hover:text-primary transition-colors">Collections</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#blog" class="text-gray-700 hover:text-primary transition-colors">Blog</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <a href="Signin.html"><button
+                    class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap">
+                    Subscribe Now
+                </button></a>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center overflow-hidden"
+        style="background-image: url('https://readdy.ai/api/search-image?query=Beautiful%20woman%20wearing%20sustainable%20eco-friendly%20clothing%20standing%20in%20lush%20green%20forest%20with%20soft%20natural%20lighting%2C%20left%20side%20has%20clean%20white%20space%20for%20text%20overlay%2C%20right%20side%20shows%20model%20in%20natural%20organic%20cotton%20dress%2C%20serene%20nature%20background%20with%20trees%20and%20plants%2C%20professional%20fashion%20photography%2C%20clean%20minimalist%20composition%2C%20soft%20green%20tones&width=1920&height=1080&seq=hero-bg&orientation=landscape'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-gradient-to-r from-white via-white/90 to-transparent"></div>
+        <!-- Floating Leaves Animation -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div
+                class="leaf-animation absolute top-20 left-10 w-6 h-6 flex items-center justify-center text-primary opacity-70">
+                <i class="ri-leaf-line ri-lg"></i>
+            </div>
+            <div
+                class="leaf-animation absolute top-40 right-20 w-6 h-6 flex items-center justify-center text-primary opacity-60">
+                <i class="ri-leaf-line ri-xl"></i>
+            </div>
+            <div
+                class="leaf-animation absolute bottom-32 left-1/4 w-6 h-6 flex items-center justify-center text-primary opacity-50">
+                <i class="ri-leaf-line ri-lg"></i>
+            </div>
+        </div>
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="w-full lg:w-1/2">
+                <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 fade-in">
+                    Wear Green, <span class="text-primary">Live Clean</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 leading-relaxed fade-in">
+                    Discover eco-conscious clothing that's biodegradable, stylish, and planet-friendly.
+                    Fashion that doesn't compromise on style while caring for our Earth.
+                </p>
+                <button
+                    class="bg-primary text-white px-8 py-4 text-lg font-semibold !rounded-button hover:bg-secondary transition-all duration-300 transform hover:scale-105 whitespace-nowrap fade-in">
+                    Subscribe Now
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Sustainable Style Made Simple</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Our circular fashion system makes sustainable living effortless and stylish
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/20 transition-colors">
+                        <i class="ri-shirt-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Choose Your Style</h3>
+                    <p class="text-gray-600">Browse our curated collection of biodegradable fashion pieces designed for
+                        conscious living</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/20 transition-colors">
+                        <i class="ri-user-heart-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Wear & Enjoy</h3>
+                    <p class="text-gray-600">Experience comfort and style while knowing your fashion choices support the
+                        planet</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/20 transition-colors">
+                        <i class="ri-truck-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Return Easily</h3>
+                    <p class="text-gray-600">Send back your worn pieces through our simple return system when you're
+                        ready</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary/20 transition-colors">
+                        <i class="ri-recycle-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Recycle & Renew</h3>
+                    <p class="text-gray-600">We transform returned garments into new beautiful pieces, completing the
+                        sustainable cycle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Featured Collection Section -->
+    <section id="collections" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Seasonal Wardrobe Capsules</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Verdura releases limited biodegradable collections each season, ethically made for conscious fashion
+                    lovers who value both style and sustainability.
+                </p>
+                <button
+                    class="bg-primary text-white px-8 py-3 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap">
+                    Shop the Collection
+                </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=Elegant%20sustainable%20organic%20cotton%20dress%20in%20soft%20green%20color%20hanging%20on%20wooden%20hanger%2C%20minimalist%20white%20background%2C%20natural%20lighting%2C%20eco-friendly%20fashion%20photography%2C%20clean%20product%20shot%2C%20biodegradable%20fabric%20texture%20visible&width=400&height=500&seq=dress-1&orientation=portrait"
+                            alt="Organic Cotton Dress" class="w-full h-64 object-cover object-top">
+                        <div class="product-overlay absolute inset-0 bg-primary/90 flex items-center justify-center">
+                            <div class="text-center text-white p-4">
+                                <p class="font-semibold mb-2">100% Organic Cotton</p>
+                                <p class="text-sm">Biodegradable • Carbon Neutral</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Organic Flow Dress</h3>
+                        <p class="text-gray-600 mb-3">Sustainable elegance for everyday wear</p>
+                        <p class="text-primary font-bold">₹7,399</p>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=Sustainable%20hemp%20fiber%20jacket%20in%20natural%20beige%20color%20on%20wooden%20hanger%2C%20clean%20white%20background%2C%20eco-friendly%20fashion%20photography%2C%20minimalist%20product%20shot%2C%20organic%20texture%20details%20visible%2C%20professional%20lighting&width=400&height=500&seq=jacket-1&orientation=portrait"
+                            alt="Hemp Jacket" class="w-full h-64 object-cover object-top">
+                        <div class="product-overlay absolute inset-0 bg-primary/90 flex items-center justify-center">
+                            <div class="text-center text-white p-4">
+                                <p class="font-semibold mb-2">Hemp Fiber Blend</p>
+                                <p class="text-sm">Compostable • Durable</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Earth Jacket</h3>
+                        <p class="text-gray-600 mb-3">Versatile outerwear for conscious living</p>
+                        <p class="text-primary font-bold">₹10,729</p>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=Sustainable%20bamboo%20fiber%20t-shirt%20in%20soft%20white%20color%20on%20wooden%20hanger%2C%20clean%20minimalist%20background%2C%20eco-friendly%20fashion%20photography%2C%20organic%20cotton%20texture%2C%20natural%20lighting%2C%20professional%20product%20shot&width=400&height=500&seq=tshirt-1&orientation=portrait"
+                            alt="Bamboo T-Shirt" class="w-full h-64 object-cover object-top">
+                        <div class="product-overlay absolute inset-0 bg-primary/90 flex items-center justify-center">
+                            <div class="text-center text-white p-4">
+                                <p class="font-semibold mb-2">Bamboo Fiber</p>
+                                <p class="text-sm">Antibacterial • Breathable</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Pure Bamboo Tee</h3>
+                        <p class="text-gray-600 mb-3">Soft comfort meets sustainability</p>
+                        <p class="text-primary font-bold">₹3,749</p>
+                    </div>
+                </div>
+                <div class="product-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="relative">
+                        <img src="https://readdy.ai/api/search-image?query=Sustainable%20linen%20pants%20in%20natural%20cream%20color%20on%20wooden%20hanger%2C%20minimalist%20white%20background%2C%20eco-friendly%20fashion%20photography%2C%20organic%20linen%20texture%20visible%2C%20clean%20product%20shot%2C%20professional%20lighting&width=400&height=500&seq=pants-1&orientation=portrait"
+                            alt="Linen Pants" class="w-full h-64 object-cover object-top">
+                        <div class="product-overlay absolute inset-0 bg-primary/90 flex items-center justify-center">
+                            <div class="text-center text-white p-4">
+                                <p class="font-semibold mb-2">Organic Linen</p>
+                                <p class="text-sm">Naturally Biodegradable</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Linen Flow Pants</h3>
+                        <p class="text-gray-600 mb-3">Effortless style for mindful living</p>
+                        <p class="text-primary font-bold">₹6,249</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">What Our Subscribers Say</h2>
+                <p class="text-xl text-gray-600">Real stories from our sustainable fashion community</p>
+            </div>
+            <div class="testimonial-carousel overflow-hidden">
+                <div class="flex transition-transform duration-500 ease-in-out" id="testimonialSlider">
+                    <div class="w-full flex-shrink-0">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg">
+                                <div class="flex items-center mb-4">
+                                    <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20young%20woman%20with%20natural%20smile%2C%20clean%20white%20background%2C%20sustainable%20fashion%20style%2C%20authentic%20portrait%20photography%2C%20warm%20lighting%2C%20eco-conscious%20lifestyle&width=80&height=80&seq=testimonial-1&orientation=squarish"
+                                        alt="Sarah Chen" class="w-12 h-12 rounded-full object-cover mr-4">
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900">Sarah Chen</h4>
+                                        <p class="text-gray-600 text-sm">Environmental Lawyer</p>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 italic">"Fashion that doesn't cost the Earth! Verdura has
+                                    completely changed how I think about my wardrobe. Beautiful pieces that align with
+                                    my values."</p>
+                                <div class="flex text-primary mt-4">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                            <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg">
+                                <div class="flex items-center mb-4">
+                                    <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20young%20man%20with%20friendly%20smile%2C%20clean%20white%20background%2C%20sustainable%20fashion%20style%2C%20authentic%20portrait%20photography%2C%20natural%20lighting%2C%20eco-conscious%20lifestyle&width=80&height=80&seq=testimonial-2&orientation=squarish"
+                                        alt="Marcus Rodriguez" class="w-12 h-12 rounded-full object-cover mr-4">
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900">Marcus Rodriguez</h4>
+                                        <p class="text-gray-600 text-sm">Sustainability Consultant</p>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 italic">"Stylish, sustainable, and fun! The quality is
+                                    incredible and knowing my clothes will biodegrade gives me peace of mind. Verdura is
+                                    the future of fashion."</p>
+                                <div class="flex text-primary mt-4">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                            <div class="testimonial-card bg-white p-8 rounded-xl shadow-lg">
+                                <div class="flex items-center mb-4">
+                                    <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20young%20woman%20with%20bright%20smile%2C%20clean%20white%20background%2C%20sustainable%20fashion%20style%2C%20authentic%20portrait%20photography%2C%20soft%20lighting%2C%20eco-conscious%20lifestyle&width=80&height=80&seq=testimonial-3&orientation=squarish"
+                                        alt="Emma Thompson" class="w-12 h-12 rounded-full object-cover mr-4">
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900">Emma Thompson</h4>
+                                        <p class="text-gray-600 text-sm">Creative Director</p>
+                                    </div>
+                                </div>
+                                <p class="text-gray-700 italic">"Finally, fashion that matches my lifestyle! The
+                                    circular system is genius and the clothes are absolutely gorgeous. I feel good
+                                    wearing Verdura."</p>
+                                <div class="flex text-primary mt-4">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Call to Action Section -->
+    <section class="py-20 relative overflow-hidden"
+        style="background-image: url('https://readdy.ai/api/search-image?query=Close-up%20texture%20of%20recycled%20organic%20cotton%20fabric%20and%20natural%20hemp%20fibers%2C%20soft%20green%20and%20cream%20colors%2C%20sustainable%20textile%20background%2C%20eco-friendly%20materials%2C%20natural%20lighting%2C%20minimalist%20composition%2C%20organic%20patterns&width=1920&height=600&seq=cta-bg&orientation=landscape'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-primary/80"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">Join the Verdura Movement</h2>
+            <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+                Be part of the fashion revolution that reduces waste, supports ethical production, and creates a more
+                sustainable future for everyone.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button
+                    class="bg-white text-primary px-8 py-4 text-lg font-semibold !rounded-button hover:bg-gray-100 transition-colors whitespace-nowrap">
+                    Subscribe Now
+                </button>
+                <button
+                    class="border-2 border-white text-white px-8 py-4 text-lg font-semibold !rounded-button hover:bg-white hover:text-primary transition-colors whitespace-nowrap">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-3xl font-[''] text-primary mb-4 block">Verdura</span>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Sustainable fashion for a better tomorrow. Join us in creating a circular economy where style
+                        meets responsibility.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-line"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="Index.html" class="text-gray-300 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="Return & Recycle.html" class="text-gray-300 hover:text-primary transition-colors">Return & Recycle</a></li>
+                        <li><a href="#collections"
+                                class="text-gray-300 hover:text-primary transition-colors">Collections</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-primary transition-colors">About</a></li>
+                        <li><a href="#blog" class="text-gray-300 hover:text-primary transition-colors">Blog</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-primary transition-colors">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-300 mb-4">Stay updated with Verdura's eco-fashion news</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Enter your email"
+                            class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 !rounded-button text-white placeholder-gray-400 focus:outline-none focus:border-primary">
+                        <button
+                            class="bg-primary text-white px-4 py-2 !rounded-button ml-2 hover:bg-secondary transition-colors whitespace-nowrap">
+                            <i class="ri-send-plane-line"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 Verdura. All rights reserved. Fashion for a sustainable future.</p>
+            </div>
+        </div>
+    </footer>
+    <script id="navigation-scroll">
+        document.addEventListener('DOMContentLoaded', function () {
+            const nav = document.querySelector('nav');
+            let lastScrollY = window.scrollY;
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 100) {
+                    nav.classList.add('shadow-lg');
+                } else {
+                    nav.classList.remove('shadow-lg');
+                }
+            });
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+    <script id="testimonial-carousel">
+        document.addEventListener('DOMContentLoaded', function () {
+            const slider = document.getElementById('testimonialSlider');
+            let currentSlide = 0;
+            const totalSlides = 1;
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+            }
+            setInterval(nextSlide, 5000);
+        });
+    </script>
+    <script id="fade-in-animation">
+        document.addEventListener('DOMContentLoaded', function () {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, observerOptions);
+            document.querySelectorAll('.product-card, .testimonial-card').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>

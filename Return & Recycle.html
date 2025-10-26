@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start a Return - Verdura Sustainable Fashion</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10b981',
+                        secondary: '#065f46'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .leaf-float {
+            animation: leafFloat 8s ease-in-out infinite;
+        }
+
+        .leaf-float:nth-child(2) {
+            animation-delay: -2s;
+        }
+
+        .leaf-float:nth-child(3) {
+            animation-delay: -4s;
+        }
+
+        .leaf-float:nth-child(4) {
+            animation-delay: -6s;
+        }
+
+        @keyframes leafFloat {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+                opacity: 0.6;
+            }
+
+            25% {
+                transform: translateY(-15px) rotate(3deg);
+                opacity: 0.8;
+            }
+
+            50% {
+                transform: translateY(-25px) rotate(-2deg);
+                opacity: 1;
+            }
+
+            75% {
+                transform: translateY(-10px) rotate(1deg);
+                opacity: 0.9;
+            }
+        }
+
+        .recycle-spin {
+            animation: recycleSpin 12s linear infinite;
+        }
+
+        @keyframes recycleSpin {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .step-card {
+            transition: all 0.4s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(16, 185, 129, 0.15);
+        }
+
+        .circular-flow {
+            animation: circularFlow 20s linear infinite;
+        }
+
+        @keyframes circularFlow {
+            0% {
+                stroke-dashoffset: 0;
+            }
+
+            100% {
+                stroke-dashoffset: -628;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+       <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                     <div class="w-28 h-28 mx-auto mb-4">
+                <img src="Images/Logo-removebg-preview.png"
+                    alt="logo" class="w-full h-full object-contain">
+            </div>
+                    <span class="text-2xl font-[''] text-primary">Verdura</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="Index.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="Return & Recycle.html" class="text-gray-700 hover:text-primary transition-colors">Return & Recycle</a>
+                    <a href="#collections" class="text-gray-700 hover:text-primary transition-colors">Collections</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#blog" class="text-gray-700 hover:text-primary transition-colors">Blog</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <a href="Signin.html"><button
+                    class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap">
+                    Subscribe Now
+                </button></a>
+            </div>
+        </div>
+    </nav>
+    <section class="pt-24 pb-12 bg-gradient-to-br from-primary/5 to-primary/10 relative overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="leaf-float absolute top-10 left-16 w-8 h-8 flex items-center justify-center text-primary/30">
+                <i class="ri-leaf-line ri-xl"></i>
+            </div>
+            <div class="leaf-float absolute top-20 right-24 w-6 h-6 flex items-center justify-center text-primary/40">
+                <i class="ri-recycle-line ri-lg"></i>
+            </div>
+            <div
+                class="leaf-float absolute bottom-10 left-1/4 w-7 h-7 flex items-center justify-center text-primary/25">
+                <i class="ri-plant-line ri-lg"></i>
+            </div>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4 fade-in-up">
+                Start Your <span class="text-primary">Return</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed fade-in-up"
+                style="animation-delay: 0.2s;">
+                Thank you for choosing to recycle with Verdura. Fill out the form below to begin your sustainable return
+                journey.
+            </p>
+        </div>
+    </section>
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="order-2 lg:order-1">
+                    <form id="return-form" class="space-y-8 bg-gray-50 p-8 rounded-2xl">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="firstName" class="block text-sm font-semibold text-gray-700 mb-2">First
+                                    Name</label>
+                                <input type="text" id="firstName" name="firstName" required
+                                    class="w-full px-4 py-3 border border-gray-200 !rounded-button focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors text-sm">
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-sm font-semibold text-gray-700 mb-2">Last
+                                    Name</label>
+                                <input type="text" id="lastName" name="lastName" required
+                                    class="w-full px-4 py-3 border border-gray-200 !rounded-button focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">Email
+                                Address</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-3 border border-gray-200 !rounded-button focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors text-sm">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold text-gray-700 mb-2">Phone
+                                Number</label>
+                            <input type="tel" id="phone" name="phone"
+                                class="w-full px-4 py-3 border border-gray-200 !rounded-button focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors text-sm">
+                        </div>
+                        <div>
+                            <label for="orderNumber" class="block text-sm font-semibold text-gray-700 mb-2">Order Number
+                                (Optional)</label>
+                            <input type="text" id="orderNumber" name="orderNumber"
+                                class="w-full px-4 py-3 border border-gray-200 !rounded-button focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors text-sm"
+                                placeholder="VER-2024-XXXXX">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-4">Items to Return</label>
+                            <div class="space-y-3">
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="items" value="organic-cotton-tshirt" class="hidden">
+                                    <div
+                                        class="checkbox-custom w-5 h-5 border-2 border-gray-300 !rounded-sm mr-3 flex items-center justify-center cursor-pointer transition-colors">
+                                        <i class="ri-check-line text-white text-sm opacity-0"></i>
+                                    </div>
+                                    <span class="text-gray-700">Organic Cotton T-Shirt</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="items" value="hemp-linen-dress" class="hidden">
+                                    <div
+                                        class="checkbox-custom w-5 h-5 border-2 border-gray-300 !rounded-sm mr-3 flex items-center justify-center cursor-pointer transition-colors">
+                                        <i class="ri-check-line text-white text-sm opacity-0"></i>
+                                    </div>
+                                    <span class="text-gray-700">Hemp Linen Dress</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="items" value="bamboo-fiber-pants" class="hidden">
+                                    <div
+                                        class="checkbox-custom w-5 h-5 border-2 border-gray-300 !rounded-sm mr-3 flex items-center justify-center cursor-pointer transition-colors">
+                                        <i class="ri-check-line text-white text-sm opacity-0"></i>
+                                    </div>
+                                    <span class="text-gray-700">Bamboo Fiber Pants</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="items" value="recycled-wool-sweater" class="hidden">
+                                    <div
+                                        class="checkbox-custom w-5 h-5 border-2 border-gray-300 !rounded-sm mr-3 flex items-center justify-center cursor-pointer transition-colors">
+                                        <i class="ri-check-line text-white text-sm opacity-0"></i>
+                                    </div>
+                                    <span class="text-gray-700">Recycled Wool Sweater</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" name="items" value="other" class="hidden">
+                                    <div
+                                        class="checkbox-custom w-5 h-5 border-2 border-gray-300 !rounded-sm mr-3 flex items-center justify-center cursor-pointer transition-colors">
+                                        <i class="ri-check-line text-white text-sm opacity-0"></i>
+                                    </div>
+                                    <span class="text-gray-700">Other (please specify below)</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="returnReason" class="block text-sm font-semibold text-gray-700 mb-2">Reason for
+                                Return</label>
+                            <div class="relative">
+                                <button type="button" id="reasonDropdown"
+                                    class="w-full px-4 py-3 border border-gray-200 !rounded-button focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors text-sm text-left bg-white flex items-center justify-between">
+                                    <span id="selectedReason">Select a reason</span>
+                                    <i class="ri-arrow-down-s-line"></i>
+                                </button>
+                                <div id="reasonOptions"
+                                    class="absolute top-full left-0 right-0 bg-white border border-gray-200 !rounded-button shadow-lg mt-1 z-10 hidden">
+                                    <div class="py-1">
+                                        <div class="reason-option px-4 py-2 hover:bg-gray-50 cursor-pointer"
+                                            data-value="end-of-lifecycle">End of lifecycle - ready for recycling</div>
+                                        <div class="reason-option px-4 py-2 hover:bg-gray-50 cursor-pointer"
+                                            data-value="size-issue">Size doesn't fit</div>
+                                        <div class="reason-option px-4 py-2 hover:bg-gray-50 cursor-pointer"
+                                            data-value="style-preference">Style preference</div>
+                                        <div class="reason-option px-4 py-2 hover:bg-gray-50 cursor-pointer"
+                                            data-value="defective">Defective item</div>
+                                        <div class="reason-option px-4 py-2 hover:bg-gray-50 cursor-pointer"
+                                            data-value="other">Other</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <input type="hidden" name="returnReason" id="returnReasonValue">
+                        </div>
+                        <div>
+                            <label for="additionalNotes"
+                                class="block text-sm font-semibold text-gray-700 mb-2">Additional Notes</label>
+                            <textarea id="additionalNotes" name="additionalNotes" rows="4" maxlength="500"
+                                class="w-full px-4 py-3 border border-gray-200 !rounded-button focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors text-sm resize-none"
+                                placeholder="Tell us more about your items or any special instructions..."></textarea>
+                            <div class="text-right text-xs text-gray-500 mt-1">
+                                <span id="charCount">0</span>/500 characters
+                            </div>
+                        </div>
+                        <div class="pt-4">
+                            <button type="submit"
+                                class="w-full bg-primary text-white px-8 py-4 text-lg font-semibold !rounded-button hover:bg-secondary transition-all duration-300 transform hover:scale-105 whitespace-nowrap">
+                                Submit Return Request
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="sticky top-24">
+                        <div class="bg-primary/5 p-8 rounded-2xl mb-8">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-6">What Happens Next?</h3>
+                            <div class="space-y-6">
+                                <div class="flex items-start">
+                                    <div
+                                        class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 flex-shrink-0 text-white text-sm font-bold">
+                                        1</div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-2">Instant Confirmation</h4>
+                                        <p class="text-gray-600 text-sm">You'll receive an email with your return
+                                            details and tracking information.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div
+                                        class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 flex-shrink-0 text-white text-sm font-bold">
+                                        2</div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-2">Prepaid Shipping Label</h4>
+                                        <p class="text-gray-600 text-sm">We'll send you a prepaid shipping label within
+                                            24 hours.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div
+                                        class="w-8 h-8 bg-primary rounded-full flex items-center justify-center mr-4 flex-shrink-0 text-white text-sm font-bold">
+                                        3</div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-900 mb-2">Sustainable Processing</h4>
+                                        <p class="text-gray-600 text-sm">Your items will be processed and recycled into
+                                            new eco-friendly garments.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white border-2 border-primary/20 p-6 rounded-2xl">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="ri-customer-service-2-line ri-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Need Help?</h4>
+                                    <p class="text-gray-600 text-sm">Our support team is here for you</p>
+                                </div>
+                            </div>
+                            <div class="space-y-2 text-sm">
+                                <p class="text-gray-600">📧 returns@verdura.com</p>
+                                <p class="text-gray-600">📱 1-800-VERDURA</p>
+                                <p class="text-gray-600">💬 Live chat available 9AM-6PM EST</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="success-modal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-2xl p-8 max-w-md mx-4 text-center">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="ri-check-line ri-2x text-white"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Return Request Submitted!</h3>
+            <p class="text-gray-600 mb-6">Thank you for choosing to recycle with Verdura. You'll receive a confirmation
+                email with your return details shortly.</p>
+            <button id="close-modal"
+                class="bg-primary text-white px-6 py-3 !rounded-button hover:bg-secondary transition-colors whitespace-nowrap">
+                Continue
+            </button>
+        </div>
+    </div>
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+                <p class="text-lg text-gray-600">Everything you need to know about our return process</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-3">How long do I have to return items?</h3>
+                    <p class="text-gray-600">You can return your Verdura garments at any time for recycling, even years
+                        after purchase. There's no time limit for our sustainability program.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Is shipping free?</h3>
+                    <p class="text-gray-600">Yes! We provide prepaid shipping labels for all returns. Just print and
+                        attach to your package.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-3">What condition should items be in?</h3>
+                    <p class="text-gray-600">Any condition is acceptable! Whether worn, damaged, or like-new, we can
+                        recycle all Verdura garments into new materials.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Do I get anything in return?</h3>
+                    <p class="text-gray-600">You'll receive a 15% discount on your next Verdura purchase as a thank you
+                        for participating in our circular fashion program.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-3xl font-[''] text-primary mb-4 block">Verdura</span>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Sustainable fashion for a better tomorrow. Join us in creating a circular economy where style
+                        meets responsibility.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-line"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                         <li><a href="Index.html" class="text-gray-300 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="Return & Recycle.html" class="text-gray-300 hover:text-primary transition-colors">Return & Recycle</a></li>
+                        <li><a href="#collections"
+                                class="text-gray-300 hover:text-primary transition-colors">Collections</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-primary transition-colors">About</a></li>
+                        <li><a href="#blog" class="text-gray-300 hover:text-primary transition-colors">Blog</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-primary transition-colors">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-300 mb-4">Stay updated with Verdura's eco-fashion news</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Enter your email"
+                            class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 !rounded-button text-white placeholder-gray-400 focus:outline-none focus:border-primary">
+                        <button
+                            class="bg-primary text-white px-4 py-2 !rounded-button ml-2 hover:bg-secondary transition-colors whitespace-nowrap">
+                            <i class="ri-send-plane-line"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 Verdura. All rights reserved. Fashion for a sustainable future.</p>
+            </div>
+        </div>
+    </footer>
+    <script id="navigation-scroll">
+        document.addEventListener('DOMContentLoaded', function () {
+            const nav = document.querySelector('nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 100) {
+                    nav.classList.add('shadow-lg');
+                } else {
+                    nav.classList.remove('shadow-lg');
+                }
+            });
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+    <script id="fade-in-animations">
+        document.addEventListener('DOMContentLoaded', function () {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                    }
+                });
+            }, observerOptions);
+            document.querySelectorAll('.fade-in-up, .step-card').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+    <script id="form-interactions">
+        document.addEventListener('DOMContentLoaded', function () {
+            // Custom checkbox functionality
+            const checkboxes = document.querySelectorAll('.checkbox-custom');
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('click', function () {
+                    const input = this.parentElement.querySelector('input[type="checkbox"]');
+                    const icon = this.querySelector('i');
+
+                    input.checked = !input.checked;
+
+                    if (input.checked) {
+                        this.classList.add('bg-primary', 'border-primary');
+                        this.classList.remove('border-gray-300');
+                        icon.classList.remove('opacity-0');
+                    } else {
+                        this.classList.remove('bg-primary', 'border-primary');
+                        this.classList.add('border-gray-300');
+                        icon.classList.add('opacity-0');
+                    }
+                });
+            });
+
+            // Dropdown functionality
+            const dropdown = document.getElementById('reasonDropdown');
+            const options = document.getElementById('reasonOptions');
+            const selectedReason = document.getElementById('selectedReason');
+            const reasonValue = document.getElementById('returnReasonValue');
+
+            dropdown.addEventListener('click', function () {
+                options.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.reason-option').forEach(option => {
+                option.addEventListener('click', function () {
+                    const value = this.getAttribute('data-value');
+                    const text = this.textContent;
+                    selectedReason.textContent = text;
+                    reasonValue.value = value;
+                    options.classList.add('hidden');
+                });
+            });
+
+            // Character counter
+            const textarea = document.getElementById('additionalNotes');
+            const charCount = document.getElementById('charCount');
+
+            textarea.addEventListener('input', function () {
+                const count = this.value.length;
+                charCount.textContent = count;
+
+                if (count > 500) {
+                    this.value = this.value.substring(0, 500);
+                    charCount.textContent = 500;
+                }
+            });
+
+            // Form submission
+            const form = document.getElementById('return-form');
+            const modal = document.getElementById('success-modal');
+            const closeModal = document.getElementById('close-modal');
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Simple validation
+                const firstName = document.getElementById('firstName').value;
+                const lastName = document.getElementById('lastName').value;
+                const email = document.getElementById('email').value;
+                const reason = reasonValue.value;
+
+                if (!firstName || !lastName || !email || !reason) {
+                    // Create and show error message
+                    let errorDiv = document.getElementById('error-message');
+                    if (!errorDiv) {
+                        errorDiv = document.createElement('div');
+                        errorDiv.id = 'error-message';
+                        errorDiv.className = 'bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded mb-4';
+                        form.insertBefore(errorDiv, form.firstChild);
+                    }
+                    errorDiv.textContent = 'Please fill in all required fields.';
+                    errorDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    return;
+                }
+
+                // Remove error message if exists
+                const errorDiv = document.getElementById('error-message');
+                if (errorDiv) {
+                    errorDiv.remove();
+                }
+
+                // Show success modal
+                modal.classList.remove('hidden');
+            });
+
+            closeModal.addEventListener('click', function () {
+                modal.classList.add('hidden');
+            });
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function (e) {
+                if (!dropdown.contains(e.target) && !options.contains(e.target)) {
+                    options.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
